@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo glow">Stopwatch App</div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+  </ul>
+
+  <button id="modeToggle" class="theme-btn">🌙</button>
+</nav>
+
+<!-- STOPWATCH -->
+<div class="stopwatch glow-box">
+  <h1 class="glow">Stopwatch</h1>
+
+  <div id="display">00:00:00.000</div>
+
+  <div class="controls">
+    <button onclick="start()">Start</button>
+    <button onclick="pause()">Pause</button>
+    <button onclick="reset()">Reset</button>
+    <button onclick="lap()">Lap</button>
+  </div>
+
+  <ul id="laps"></ul>
+
+  <p class="hint">
+    Shortcuts: <b>S</b> Start | <b>P</b> Pause |
+    <b>R</b> Reset | <b>L</b> Lap
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
